@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+def ksp = new Properties()
+def ksf = new File(System.getProperty('user.home'), 'and/keys/keystore.properties')
+if (ksf.exists()) ksf.withInputStream { ksp.load(it) }
+android {
+  namespace 'com.phonekb'
+  compileSdk 35
+  defaultConfig { applicationId 'com.phonekb'; minSdk 24; targetSdk 35; versionCode 18; versionName '6.1' }
+  compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+  signingConfigs { release { if (ksf.exists()) { storeFile file(ksp['storeFile']); storePassword ksp['storePassword']; keyAlias ksp['keyAlias']; keyPassword ksp['keyPassword'] } } }
+  buildTypes { release { minifyEnabled false; signingConfig signingConfigs.release } }
+}
+dependencies {
+  implementation 'com.google.android.material:material:1.12.0'
+  implementation 'com.journeyapps:zxing-android-embedded:4.3.0'
+}

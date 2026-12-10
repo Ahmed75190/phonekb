@@ -1,0 +1,10 @@
+<resources>
+  <color name="kb_bg">#ECE6F0</color>
+  <color name="kb_key">#FFFFFF</color>
+  <color name="kb_key_text">#1D1B20</color>
+  <color name="kb_special">#D9CFEA</color>
+  <color name="kb_accent">#6750A4</color>
+  <color name="kb_accent_text">#FFFFFF</color>
+  <color name="kb_ok">#1B7F3B</color>
+  <color name="kb_bad">#B3261E</color>
+</resources>

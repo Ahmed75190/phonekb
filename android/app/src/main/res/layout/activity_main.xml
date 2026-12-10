@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root" android:layoutDirection="rtl"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp">
+
+  <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+      android:orientation="horizontal" android:gravity="center_vertical">
+    <ImageView android:layout_width="34dp" android:layout_height="34dp" android:src="@mipmap/ic_launcher"
+        android:importantForAccessibility="no"/>
+    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:layout_marginStart="12dp" android:textSize="20sp" android:textStyle="bold"
+        android:textColor="?attr/colorOnSurface" android:text="@string/app_title"/>
+    <ImageButton android:id="@+id/setBtn" android:layout_width="48dp" android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_settings"
+        android:contentDescription="@string/menu_settings"/>
+    <ImageButton android:id="@+id/menuBtn" android:layout_width="48dp" android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_more"
+        android:contentDescription="@string/menu_desc"/>
+  </LinearLayout>
+
+  <com.google.android.material.card.MaterialCardView
+      android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+      app:cardCornerRadius="28dp" app:cardElevation="0dp" app:cardBackgroundColor="?attr/colorSecondaryContainer">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="64dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="20dp" android:paddingEnd="12dp" android:paddingTop="8dp" android:paddingBottom="8dp">
+      <View android:id="@+id/statusDot" android:layout_width="12dp" android:layout_height="12dp"/>
+      <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+          android:layout_marginStart="12dp" android:orientation="vertical">
+        <TextView android:id="@+id/statusTitle" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="18sp" android:textStyle="bold" android:textColor="?attr/colorOnSecondaryContainer"/>
+        <TextView android:id="@+id/statusDetail" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="13sp" android:textColor="?attr/colorOnSecondaryContainer" android:visibility="gone"/>
+      </LinearLayout>
+      <com.google.android.material.button.MaterialButton android:id="@+id/scanBtn"
+          android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone"
+          android:text="@string/scan_qr" app:cornerRadius="20dp"/>
+    </LinearLayout>
+  </com.google.android.material.card.MaterialCardView>
+
+  <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+      android:layout_marginTop="12dp" android:layout_marginBottom="12dp">
+    <EditText android:id="@+id/typeInput" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@drawable/bg_typebox" android:padding="20dp" android:paddingBottom="44dp"
+        android:gravity="start|top" android:textSize="18sp" android:hint="@string/type_hint"
+        android:textColor="?attr/colorOnSurface" android:textColorHint="?attr/colorOnSurfaceVariant"
+        android:inputType="textMultiLine|textNoSuggestions" android:textDirection="firstStrong"/>
+    <TextView android:id="@+id/typeNote" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start" android:layout_margin="20dp" android:textSize="13sp"
+        android:textColor="?attr/colorOnSurfaceVariant" android:drawablePadding="8dp"/>
+  </FrameLayout>
+
+  <com.google.android.material.card.MaterialCardView
+      android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginBottom="12dp"
+      app:cardCornerRadius="28dp" app:cardElevation="0dp" app:cardBackgroundColor="?attr/colorSurfaceContainerHigh">
+    <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/clipSwitch"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:paddingStart="20dp" android:paddingEnd="20dp" android:textSize="15sp"
+        android:text="@string/clip_share"/>
+  </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

@@ -1,0 +1,30 @@
+<resources>
+  <style name="Theme.PhoneKB" parent="Theme.Material3.DayNight.NoActionBar">
+    <item name="colorPrimary">#6750A4</item>
+    <item name="colorOnPrimary">#FFFFFF</item>
+    <item name="colorPrimaryContainer">#EADDFF</item>
+    <item name="colorOnPrimaryContainer">#21005D</item>
+    <item name="colorSecondaryContainer">#E8DEF8</item>
+    <item name="colorOnSecondaryContainer">#1D192B</item>
+    <item name="colorSurface">#FEF7FF</item>
+    <item name="android:windowBackground">?attr/colorSurface</item>
+    <item name="android:statusBarColor">@android:color/transparent</item>
+    <item name="android:windowLightStatusBar">true</item>
+  </style>
+  <style name="Key" parent="Widget.Material3.Button.TonalButton">
+    <item name="cornerRadius">24dp</item>
+    <item name="android:textSize">16sp</item>
+    <item name="android:minHeight">56dp</item>
+    <item name="android:insetTop">0dp</item>
+    <item name="android:insetBottom">0dp</item>
+    <item name="android:layout_margin">4dp</item>
+    <item name="android:layout_width">0dp</item>
+    <item name="android:layout_height">wrap_content</item>
+    <item name="android:layout_weight">1</item>
+    <item name="android:minWidth">0dp</item>
+    <item name="android:paddingStart">2dp</item>
+    <item name="android:paddingEnd">2dp</item>
+    <item name="android:maxLines">1</item>
+    <item name="android:ellipsize">none</item>
+  </style>
+</resources>
